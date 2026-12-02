@@ -43,7 +43,7 @@
     "hono-simple-di": "0.2.1",
     "isbot": "5.2.4",
     "lodash-es": "4.18.1",
-    "lucide-react": "1.83.0",
+    "lucide-react": "1.84.0",
     "openai": "7.65.0",
     "pg": "8.23.1",
     "pino": "10.4.0",
