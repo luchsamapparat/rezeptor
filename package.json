@@ -31,7 +31,7 @@
     "@radix-ui/react-slot": "1.5.1",
     "@react-router/node": "8.5.3",
     "@tailwindcss/vite": "4.3.5",
-    "@tanstack/react-query": "5.108.5",
+    "@tanstack/react-query": "5.108.6",
     "@types/lodash-es": "4.17.12",
     "capitalize": "2.0.4",
     "class-variance-authority": "0.7.1",
