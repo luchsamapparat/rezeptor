@@ -21,6 +21,12 @@
     {
       "matchManagers": ["dockerfile"],
       "pinDigests": true
+    },
+    {
+      "matchManagers": ["dockerfile"],
+      "matchUpdateTypes": ["digest"],
+      "automerge": true,
+      "platformAutomerge": false
     }
   ]
 }
